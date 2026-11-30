@@ -1,6 +1,6 @@
 cask "romp" do
-  version "0.22.0"
-  sha256 "721988a8beea39767764173aaee28e42de3740ca44b030057e0b8e8f9b2fb97e"
+  version "0.23.0"
+  sha256 "50b125b80bfc0f9e6d64e3f0331eed867a9cb2bc9e583efd675afd48dd4c1e34"
 
   url "https://github.com/RompEmu/RomP/releases/download/v#{version}/RomP-#{version}-macos-arm64.zip"
   name "RomP"
